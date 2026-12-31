@@ -1,16 +1,12 @@
 **Hi there!** <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="35" alt="Waving hello">
 
-I'm [Yameen](https://yameenrizeq.com), a Computer Science student at UNC Charlotte building full-stack and AI-powered software.
+I'm [Yameen](https://yameenrizeq.com), a Software Engineer at RAZOR and a Computer Science student at UNC Charlotte.
 
-I build full-stack applications, backend systems, and AI-powered products. If an idea pops into my head, chances are I’ll build it and try to ship it.
+My background is in Java backend development, full-stack software, and applied AI. I previously interned at Marketeq Digital as an AI Systems Engineer, working on fintech systems and backend integrations.
 
-I've built over 100 repositories, but privately, it’s probably more than 200 at this point.
+I'm completing a B.S. in Computer Science with a Software Engineering concentration (May 2027) and pursuing Early Entry graduate coursework toward an M.S. in Computer Science with an Artificial Intelligence concentration (expected May 2028).
 
-I'm pursuing my B.S. in Computer Science with a Software Engineering concentration, and was admitted to UNC Charlotte’s Early Entry M.S. in Computer Science program with a focus in Artificial Intelligence.
-
-My main focus right now is [**Verdict**](https://github.com/Yameen05/Verdict), an AI-powered equity research platform I’m building into a real product. It combines SEC filings, financial data, news, and multi-agent AI workflows to generate explainable investment research.
-
-I also build full-stack projects like [**Tally**](https://github.com/Yameen05/Tally), a personal finance tracker built with Spring Boot and React.
+I'm also the founding software engineer of [**Verdict**](https://github.com/Yameen05/Verdict), a multi-agent research platform, and the developer of [**Tally**](https://github.com/Yameen05/Tally), a personal finance dashboard built with Java, Spring Boot, and React.
 
 Outside of coding, I'm into soccer, the gym, and getting better every day.
 
@@ -30,8 +26,9 @@ Outside of coding, I'm into soccer, the gym, and getting better every day.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [**Verdict**](https://github.com/Yameen05/Verdict) | AI-powered equity research platform built to analyze SEC filings, financial data, news, and market context, then generate explainable buy / hold / sell reports. Main project I’m actively working to ship as a real product. | Python · FastAPI · LangGraph · React · Pinecone |
+| [**Verdict**](https://github.com/Yameen05/Verdict) | AI-powered equity research platform built to analyze SEC filings, financial data, news, and market context, then generate explainable buy / hold / sell reports. Active independent project. | Python · FastAPI · LangGraph · React · Pinecone |
 | [**Tally**](https://github.com/Yameen05/Tally) | Full-stack personal finance tracker for income, expenses, budgets, categorized spending, and AI-assisted financial insights. | Java · Spring Boot · React · MySQL |
-| [**Trimly**](https://github.com/Yameen05/Trimly) | Barbershop booking platform with authentication, availability, booking, cancellation, rebooking, and an AI assistant. | Django · React · TypeScript · OpenAI |
+| [**Trimly**](https://github.com/Yameen05/Trimly) | Barber discovery, community reviews, and owner-approved appointment requests. | Django · React · TypeScript · PostgreSQL |
+| [**Report Hub API**](https://github.com/Yameen05/report-hub-api) | Backend API with authorization, concurrency-safe updates, approvals, protected attachments, and an outbox worker. | TypeScript · Node.js · Fastify · OpenAPI |
 
 More on [yameenrizeq.com](https://yameenrizeq.com) :)
