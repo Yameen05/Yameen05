@@ -6,7 +6,7 @@ My background is in Java backend development, full-stack software, and applied A
 
 I'm completing a B.S. in Computer Science with a Software Engineering concentration (May 2027) and pursuing Early Entry graduate coursework toward an M.S. in Computer Science with an Artificial Intelligence concentration (expected May 2028).
 
-I'm also the founding software engineer of [**Verdict**](https://github.com/Yameen05/Verdict), a multi-agent research platform, and the developer of [**Tally**](https://github.com/Yameen05/Tally), a personal finance dashboard built with Java, Spring Boot, and React.
+I built [**Verdict**](https://github.com/Yameen05/Verdict), a multi-agent research platform, and [**Tally**](https://github.com/Yameen05/Tally), a personal finance dashboard built with Java, Spring Boot, and React.
 
 Outside of coding, I'm into soccer, the gym, and getting better every day.
 
@@ -26,7 +26,7 @@ Outside of coding, I'm into soccer, the gym, and getting better every day.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [**Verdict**](https://github.com/Yameen05/Verdict) | AI-powered equity research platform built to analyze SEC filings, financial data, news, and market context, then generate explainable buy / hold / sell reports. Active independent project. | Python · FastAPI · LangGraph · React · Pinecone |
+| [**Verdict**](https://github.com/Yameen05/Verdict) | AI-powered equity research platform built to analyze SEC filings, financial data, news, and market context, then generate explainable buy / hold / sell reports. | Python · FastAPI · LangGraph · React · Pinecone |
 | [**Tally**](https://github.com/Yameen05/Tally) | Full-stack personal finance tracker for income, expenses, budgets, categorized spending, and AI-assisted financial insights. | Java · Spring Boot · React · MySQL |
 | [**Trimly**](https://github.com/Yameen05/Trimly) | Barber discovery, community reviews, and owner-approved appointment requests. | Django · React · TypeScript · PostgreSQL |
 | [**Report Hub API**](https://github.com/Yameen05/report-hub-api) | Backend API with authorization, concurrency-safe updates, approvals, protected attachments, and an outbox worker. | TypeScript · Node.js · Fastify · OpenAPI |
