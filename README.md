@@ -4,7 +4,7 @@ I'm [Yameen](https://yameenrizeq.com), a Software Engineer at RAZOR and a Comput
 
 My background is in Java backend development, full-stack software, and applied AI. I previously interned at Marketeq Digital as an AI Systems Engineer, working on fintech systems and backend integrations.
 
-I'm completing a B.S. in Computer Science with a Software Engineering concentration (May 2027) and pursuing Early Entry graduate coursework toward an M.S. in Computer Science with an Artificial Intelligence concentration (expected May 2028).
+I'm completing a B.S. in Computer Science with a Software Engineering concentration (May 2027). I'm pursuing an M.S. in Computer Science with a concentration in Artificial Intelligence at UNC Charlotte (expected May 2028).
 
 I built [**Verdict**](https://github.com/Yameen05/Verdict), a multi-agent research platform, and [**Tally**](https://github.com/Yameen05/Tally), a personal finance dashboard built with Java, Spring Boot, and React.
 
